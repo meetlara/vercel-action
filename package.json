@@ -45,9 +45,9 @@
     "@actions/http-client": "^4.0.1",
     "@octokit/webhooks": "^14.2.0",
     "@vercel/client": "^18.2.14",
-    "axios": "^1.20.0",
+    "axios": "^1.21.0",
     "common-tags": "^1.8.2",
-    "vercel": "^59.3.0"
+    "vercel": "^65.12.0"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^3.16.0",
@@ -126,14 +126,15 @@
       "tar@7.5.15": "^7.5.21",
       "tar@7.5.20": "^7.5.21",
       "tar@7.5.7": "^7.5.21",
-      "undici@5": "^6.29.1",
-      "undici@5.28.4": "^6.29.1",
-      "undici@6.25.0": "^6.29.1",
-      "undici@6.27.0": "^6.29.1",
       "undici@7.25.0": "^7.30.1",
       "undici@7.28.0": "^7.30.1",
       "zod@3": "^4.6.6",
-      "zod@4.1.11": "^4.6.6"
+      "zod@4.1.11": "^4.6.6",
+      "@bytecodealliance/preview2-shim@0": "0.27.0",
+      "undici@6": "7.30.4",
+      "undici@5": "7.30.4",
+      "tar@7": "8.0.0",
+      "minimatch@10": "11.0.10"
     }
   }
 }
